@@ -54,9 +54,8 @@ python backend/manage.py createsuperuser
 4. Start server
 
 ```bash
-export REDIS_URL=redis://localhost:6379/0
-export DEBUG=1
-python backend/manage.py runserver 0.0.0.0:8000
+(Optional) export REDIS_URL=redis://localhost:6379/0
+DEBUG=1 python backend/manage.py runserver 0.0.0.0:8000
 ```
 
 Backend URLs:
